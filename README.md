@@ -24,3 +24,11 @@ Le taux est fixé à **1 USD = 8 650 GNF** pour cet exercice.
 | --- | --- | --- |
 | GNF vers USD | 86 500 GNF | 10 USD |
 | USD vers GNF | 10 USD | 86 500 GNF |
+
+## Vérifications
+
+Les cinq cellules de code ont été exécutées dans l’ordre avec des saisies simulées, sans erreur.
+
+- Conversion de 86 500 GNF en 10 USD et de 10 USD en 86 500 GNF.
+- Dans la dernière version, refus d’un choix invalide et des montants négatifs ou nuls.
+- Sortie de chacune des deux boucles avec `q`.
