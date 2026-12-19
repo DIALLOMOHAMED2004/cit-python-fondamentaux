@@ -1,34 +1,53 @@
-# cit-python-fondamentaux
+# Python — Fondamentaux (Module 1)
 
-Notebooks du module 1 — Formation Intensive en IA.
-
-Ce dépôt regroupe les exercices pratiques réalisés pour apprendre les fondamentaux de Python.
+Ce dépôt regroupe mes travaux pratiques du premier module de la Formation Intensive en Intelligence Artificielle (CIT).
+Les notebooks illustrent les fondamentaux de Python à travers des exemples liés à des situations du quotidien en Guinée.
 
 ## Contenu
 
-- [Chapitre 1 — Convertisseur GNF/USD](chapitre1_convertisseur.ipynb) : conversion entre le franc guinéen et le dollar américain, saisie avec `input()`, conditions et boucle `while`.
-
-## Utilisation en local
-
-1. Télécharger le notebook et l’ouvrir dans Jupyter ou VS Code avec les extensions Python et Jupyter.
-2. Choisir un noyau Python 3 et exécuter les cellules dans l’ordre.
-3. Saisir les valeurs demandées. Dans chaque boucle, taper `q` pour quitter et passer à la suite.
-
-Le notebook utilise uniquement les fonctions intégrées de Python. Les résultats des essais sont enregistrés dans le fichier.
-
-## Exemples
-
-Le taux est fixé à **1 USD = 8 650 GNF** pour cet exercice.
-
-| Conversion | Montant de départ | Résultat |
+| Chapitre | Notebook | Notions abordées |
 | --- | --- | --- |
-| GNF vers USD | 86 500 GNF | 10 USD |
-| USD vers GNF | 10 USD | 86 500 GNF |
+| 1 | [Convertisseur GNF/USD](chapitre1_convertisseur.ipynb) | Variables, saisie clavier, conditions et boucles |
+| 2 | [Gestion de stock](chapitre2_gestion_stock.ipynb) | Dictionnaires, fonctions et calcul de la valeur du stock |
+| 3 | [Carnet Mobile Money](chapitre3_transactions_mobile_money.ipynb) | Classes, héritage, commissions et fichiers CSV |
 
-## Vérifications
+## Environnement
 
-Les cinq cellules de code ont été exécutées dans l’ordre avec des saisies simulées, sans erreur.
+- Python 3.12 (ou une version compatible de Python 3)
+- VS Code avec les extensions Python et Jupyter
+- Un noyau Python avec `ipykernel` installé
+- Git pour le suivi des versions
 
-- Conversion de 86 500 GNF en 10 USD et de 10 USD en 86 500 GNF.
-- Dans la dernière version, refus d’un choix invalide et des montants négatifs ou nuls.
-- Sortie de chacune des deux boucles avec `q`.
+Les exemples utilisent uniquement les fonctionnalités intégrées de Python et sa bibliothèque standard.
+
+## Exécution en local
+
+1. Cloner le dépôt :
+
+   ```bash
+   git clone https://github.com/DIALLOMOHAMED2004/cit-python-fondamentaux.git
+   cd cit-python-fondamentaux
+   ```
+
+2. Créer et activer un environnement virtuel (Linux) :
+
+   ```bash
+   python3 -m venv .venv
+   source .venv/bin/activate
+   python -m pip install ipykernel
+   ```
+
+3. Ouvrir le dossier dans VS Code, sélectionner le noyau Python de l'environnement virtuel, puis exécuter les cellules de haut en bas.
+
+Le chapitre 1 attend des saisies clavier : taper `q` pour quitter chaque boucle.
+Le chapitre 3 génère `transactions.csv`, qui peut ensuite être ouvert dans un tableur.
+
+## Exemples de résultats
+
+- Chapitre 1 : 86 500 GNF = 10 USD (taux pédagogique de 8 650 GNF par USD).
+- Chapitre 2 : ajout de produits, contrôle du stock et calcul de sa valeur.
+- Chapitre 3 : 7 000 GNF de commissions et 1 100 000 GNF de dépôts dans l'exemple.
+
+## Auteur
+
+[DIALLOMOHAMED2004](https://github.com/DIALLOMOHAMED2004)
