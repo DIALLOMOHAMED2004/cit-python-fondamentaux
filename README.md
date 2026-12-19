@@ -48,6 +48,17 @@ Le chapitre 3 génère `transactions.csv`, qui peut ensuite être ouvert dans un
 - Chapitre 2 : ajout de produits, contrôle du stock et calcul de sa valeur.
 - Chapitre 3 : 7 000 GNF de commissions et 1 100 000 GNF de dépôts dans l'exemple.
 
+## Compétences acquises
+
+- Manipulation des variables et des types de données.
+- Utilisation des conditions et des boucles.
+- Manipulation des listes et des dictionnaires.
+- Création de fonctions réutilisables.
+- Programmation orientée objet et héritage.
+- Lecture et écriture de fichiers CSV.
+- Gestion des versions avec Git et GitHub.
+
+
 ## Auteur
 
 [DIALLOMOHAMED2004](https://github.com/DIALLOMOHAMED2004)
